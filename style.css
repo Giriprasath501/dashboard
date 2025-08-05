@@ -1,0 +1,113 @@
+:root{
+     --primary-color: #3498db;
+     --secondary-color: #2ecc71;
+     --accent-color: #e74c3c;
+     --background-color: #f5f5f5;
+     --background-field:#e5ebf3;
+     --text-color: #222;
+     --white: #ffffff;
+     --black: #000000;
+     --font-size: 18px;
+     --padding-small: 8px;
+     --padding-medium: 18px;
+     --padding-large: 32px;
+     --margin-small: 8px;
+     --margin-medium: 16px;
+     --margin-large: 32px;
+     --head-size: 32px;
+     --font-main: 'Roboto', sans-serif
+     
+
+}
+html,body{
+    height:100%;
+    margin: 0;
+    font-family: var(--font-main); 
+}
+.container{
+    display: grid;
+    grid-template-columns: minmax(200px,300px) 1fr;
+    grid-template-rows: repeat(4,1fr);
+    height: 100vh;
+}
+nav{
+    background-color: var(--primary-color);
+    grid-column: 1 / 2;
+    grid-row: 1 / 5;
+    display: flex;
+    color: var(--white);
+    flex-direction: column;
+    padding: var(--padding-medium);
+    
+    
+
+}
+h1{
+    font-size: var(--head-size);
+    margin-bottom: var(--margin-medium);
+    margin-top: 0;
+    
+}
+ul{
+    color: var(--white);
+    list-style: none;
+    padding: 5px; 
+}
+a{
+    text-decoration: none;
+    color: inherit;
+    font-size: var(--font-size);
+    display: block;
+    margin-bottom: var(--margin-medium);
+    
+}
+header{
+    grid-row: 1 / 2;
+    grid-column: 2 / 5;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: auto auto;
+    padding: 0 var(--padding-medium);
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+input{
+    width: 80vh;
+    height: 30px;
+    border-radius: 16px;
+    border: none;
+    background-color: var(--background-field);
+    display: flex;
+    justify-content: center;
+    grid-column: 1 / 2;
+    margin-left: var(--margin-medium);
+
+}
+.loger,.buttons{
+    text-align: right;
+}
+.loger p{
+    grid-column: 2 / 3;
+    font-size: var(--font-size);
+    font-weight: bold;
+    margin-right: var(--margin-medium);
+
+}
+.user{
+    grid-column: 1 / 2;
+    margin-left: var(--margin-medium);
+
+}
+.buttons button{
+    grid-column: 2 / 3;
+    width: 90px;
+    height: 40px;
+    border: none;
+    border-radius: 20px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    font-size: var(--font-size);
+    margin-right: var(--margin-medium);
+}
+
+
